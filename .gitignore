@@ -1,0 +1,31 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+**/captures/
+local.properties
+.gradle/caches/
+.gradle/daemon/
+.gradle/native/
+.gradle/wrapper/
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Log/Temp files
+*.log
+/tmp/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Misc
+app/release/
+app/debug/
+*.apk
+*.aab

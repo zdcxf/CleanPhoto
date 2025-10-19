@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CleanPhoto</string>
+    <string name="permission_title">需要读取图片权限</string>
+    <string name="permission_message">为了帮助您整理和清理照片，我们需要读取您设备中的图片。这有助于我们扫描相册并进行智能审阅。</string>
+    <string name="button_allow">允许访问</string>
+    <string name="button_retry">重新请求</string>
+    <string name="button_settings">前往设置</string>
+    <string name="button_continue">继续</string>
+    <string name="permission_denied_message">您已拒绝权限，无法读取相册。</string>
+    <string name="permission_permanently_denied_message">您选择了不再询问。请在系统设置中为 CleanPhoto 开启读取图片的权限。</string>
+    <string name="review_title">审阅</string>
+</resources>
