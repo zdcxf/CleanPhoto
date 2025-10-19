@@ -1,0 +1,56 @@
+# Android/IntelliJ
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Keystores
+*.jks
+*.keystore
+
+# Gradle
+/build/
+**/build/
+**/out/
+
+# Log files
+*.log
+
+# Generated files
+.gen/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+
+# APK/AAB
+*.apk
+*.ap_*
+*.aab
+
+# VS Code
+.vscode/
+
+# NDK
+obj/
+
+# Kotlin/Java caches
+.classpath
+.project
+.settings/
+.kotlin/
+
+# Misc
+*.swp
+*.swo
+.idea/
+local.properties
