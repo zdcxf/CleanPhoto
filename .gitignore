@@ -1,0 +1,54 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Gradle/Build outputs
+.gradle/
+build/
+out/
+
+# Android specific
+local.properties
+.cxx/
+captures/
+outputs/
+*.keystore
+*.jks
+
+# Java/Kotlin
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Node (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (if present)
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+ENV/
+
+# Coverage reports
+coverage/
+*.lcov
+*.coverage
+
+# Misc
+*.orig
