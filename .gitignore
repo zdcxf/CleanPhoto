@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Mac
+.DS_Store
+
+# Kotlin/Java
+out/
+
+# Logs
+*.log
+
+# Generated
+generated/
+
+# Keystores
+*.jks
+*.keystore
+
+# Misc
+*.apk
+*.aab
