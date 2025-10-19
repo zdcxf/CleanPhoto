@@ -1,0 +1,29 @@
+# Android/IntelliJ
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Logs
+*.log
+
+# Android Studio Navigation editor temp files
+*.xml~
+
+# Gradle
+.gradle/
+build/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Misc
+/local.properties
+**/build/
+**/out/
