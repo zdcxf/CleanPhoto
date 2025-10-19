@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CleanPhoto Demo</title>
+    <style>
+      body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+      .container { padding-bottom: 70px; }
+      .toolbar { display: flex; gap: 8px; padding: 16px; align-items: center; }
+      .photo { display: flex; align-items: center; justify-content: center; height: 240px; border: 1px solid #eee; margin: 16px; border-radius: 8px; background: #fafafa; }
+      button.primary { background: #1976d2; color: white; border: none; padding: 8px 12px; border-radius: 6px; }
+      button.secondary { background: #ddd; border: none; padding: 8px 12px; border-radius: 6px; }
+      button:disabled { opacity: .6; cursor: not-allowed; }
+      .index { padding: 0 16px; color: #555; }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <!-- React via CDN for demo -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <script type="module">
+      import { ReviewViewModel } from '../ReviewViewModel.js';
+
+      const e = React.createElement;
+
+      function StatsBar({ keptCount, deletedCount, onDelete }) {
+        const canDelete = deletedCount > 0;
+        return e('div', { style: {
+          position: 'fixed', left: 0, right: 0, bottom: 0, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '10px 16px', background: 'rgba(0,0,0,0.75)', color: '#fff', backdropFilter: 'blur(8px)', zIndex: 1000,
+        } },
+          e('div', { style: { display: 'flex', gap: 12, fontSize: 14 } },
+            e('span', { style: { padding: '4px 8px', background: 'rgba(255,255,255,0.12)', borderRadius: 6 } }, `已保留 ${keptCount}`),
+            e('span', { style: { padding: '4px 8px', background: 'rgba(255,64,64,0.25)', borderRadius: 6 } }, `待删除 ${deletedCount}`),
+          ),
+          e('button', { onClick: onDelete, disabled: !canDelete, style: { padding: '8px 12px', fontWeight: 600, borderRadius: 6, border: 'none', cursor: canDelete ? 'pointer' : 'not-allowed', background: canDelete ? '#e53935' : '#555', color: canDelete ? '#fff' : '#999' } }, `删除${deletedCount}张`),
+        );
+      }
+
+      function App() {
+        const [vm] = React.useState(() => new ReviewViewModel({ items: Array.from({ length: 10 }, (_, i) => ({ id: i + 1 })) }));
+        const [, force] = React.useReducer(x => x + 1, 0);
+
+        function update() { force(); }
+
+        return e('div', { className: 'container' },
+          e('div', { className: 'toolbar' },
+            e('button', { className: 'secondary', onClick: () => { vm.undo(); update(); } , disabled: !vm.canUndo }, '撤销'),
+            e('button', { className: 'primary', onClick: () => { vm.markKeep(); update(); } }, '保留'),
+            e('button', { className: 'primary', onClick: () => { vm.markDelete(); update(); } }, '待删'),
+            e('span', { className: 'index' }, `索引 ${vm.currentIndex + 1} / ${vm.items.length}`),
+          ),
+          e('div', { className: 'photo' }, `照片 #${vm.currentIndex + 1}`),
+          e(StatsBar, { keptCount: vm.keptCount, deletedCount: vm.deletedCount, onDelete: () => { vm.deleteMarked(); update(); } })
+        );
+      }
+
+      ReactDOM.createRoot(document.getElementById('app')).render(React.createElement(App));
+    </script>
+  </body>
+</html>
