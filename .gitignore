@@ -1,0 +1,46 @@
+# Android/Gradle
+.gradle/
+/local.properties
+/**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystores and signing
+*.jks
+*.keystore
+keystore.properties
+keystore.jks
+
+# Generated files
+**/generated/
+**/outputs/
+**/*.apk
+**/*.aab
+**/*.ap_ 
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java
+*.class
+
+# NDK
+obj/
+
+# Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# Misc
+*.swp
+*.swo
