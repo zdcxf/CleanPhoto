@@ -1,0 +1,48 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.tmp
+*.swp
+*.swo
+
+# Node
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+yarn-error.log
+package-lock.json
+pnpm-lock.yaml
+
+# Build outputs
+build/
+dist/
+.out/
+.next/
+.cache/
+coverage/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Misc
+.tmp/
+.cache/
+.sass-cache/
+.husky/_/
