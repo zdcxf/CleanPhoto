@@ -1,0 +1,84 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+outputs/
+
+# Keystores
+*.jks
+*.keystore
+
+# Misc
+*.swp
+*.tmp
+
+# Kotlin/Java
+bin/
+out/
+
+# Generated
+**/generated/
+
+# APKs
+*.apk
+*.aab
+
+# NDK
+obj/
+
+# Firebase/Crashlytics
+firebase-debug.log
+crashlytics-build.properties
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# Lint
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# Jetpack Compose
+**/compose-*/
+
+# Signing/config
+signing.properties
+keys.properties
+
+# Kotlin build cache
+.kotlinc/
+
+# IntelliJ
+*.class
+
+# Maven
+.mvn/
+**/target/
+
+# Markdown temp
+*.md.tmp
