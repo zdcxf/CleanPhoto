@@ -1,0 +1,43 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keystore files
+*.jks
+*.keystore
+
+# Generated files
+captures/
+outputs/
+
+# Log files
+*.log
+
+# Kotlin/Java
+*.class
+
+# Android
+**/generated/
+**/release/
+
+# Misc
+.cxx/
+.externalNativeBuild/
+
+# VSCode
+.vscode/
