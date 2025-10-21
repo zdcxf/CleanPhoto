@@ -1,0 +1,35 @@
+# Android / Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NDK / CMake
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# Local config
+local.properties
+
+# Keystores (do NOT commit release keystores)
+*.jks
+*.keystore
+*.keystore.b64
+
+# Logs
+*.log
+
+# Generated files
+app/release/
